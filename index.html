@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Termotech — Software for Industrial & Energy Systems | Bengaluru</title>
+<title>Termotech — Software for Industrial & Energy Systems | Bengaluru & Hyderabad</title>
 <meta name="description" content="Termotech is a software and digital engineering company building monitoring, IoT, predictive maintenance, and platform systems for manufacturing, energy, and industrial operators.">
-<meta name="keywords" content="Termotech, industrial software company, industrial IoT, predictive maintenance software, energy sector software, manufacturing software Bengaluru, SCADA integration, software company Bengaluru">
+<meta name="keywords" content="Termotech, industrial software company, industrial IoT, predictive maintenance software, energy sector software, manufacturing software Bengaluru, SCADA integration, software company Bengaluru, software company Hyderabad, software company Uppal">
 <meta name="robots" content="index, follow">
 <meta name="author" content="Termotech">
 <link rel="canonical" href="https://termotech.in/">
@@ -39,6 +39,18 @@
     "postalCode": "560045",
     "addressCountry": "IN"
   },
+  "location": {
+    "@type": "Place",
+    "name": "Termotech Hyderabad Branch",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Uppal",
+      "addressLocality": "Hyderabad",
+      "addressRegion": "Telangana",
+      "postalCode": "500039",
+      "addressCountry": "IN"
+    }
+  },
   "description": "Software and digital engineering company building monitoring, IoT, predictive maintenance, and platform systems for industrial and energy operators.",
   "industry": "Software Development"
 }
@@ -48,73 +60,31 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --bg:#0E1613;
-    --surface:#152019;
-    --surface-2:#1B2822;
-    --text:#EEEAE1;
-    --muted:#8FA096;
-    --line:#2A362F;
-    --accent:#FF6A3D;
-    --accent-dim:#8B3A20;
-    box-sizing:border-box;
-    padding-top:env(safe-area-inset-top,0px);
-    padding-bottom:env(safe-area-inset-bottom,0px);
-  }
+  :root{--bg:#0E1613; --surface:#152019; --surface-2:#1B2822; --text:#EEEAE1; --muted:#8FA096; --line:#2A362F; --accent:#FF6A3D; --accent-dim:#8B3A20; box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);}
   @media (prefers-color-scheme: light){
-    :root:not([data-theme="dark"]){
-      --bg:#F3F1EC; --surface:#FFFFFF; --surface-2:#EAE7DF;
-      --text:#161A17; --muted:#5B6660; --line:#DAD5CB;
-      --accent:#D9481E; --accent-dim:#F2C2AE;
-    }
+    :root:not([data-theme="dark"]){--bg:#F3F1EC; --surface:#FFFFFF; --surface-2:#EAE7DF; --text:#161A17; --muted:#5B6660; --line:#DAD5CB; --accent:#D9481E; --accent-dim:#F2C2AE;}
   }
-  :root[data-theme="dark"]{
-    --bg:#0E1613; --surface:#152019; --surface-2:#1B2822;
-    --text:#EEEAE1; --muted:#8FA096; --line:#2A362F;
-    --accent:#FF6A3D; --accent-dim:#8B3A20;
-  }
+  :root[data-theme="dark"]{--bg:#0E1613; --surface:#152019; --surface-2:#1B2822; --text:#EEEAE1; --muted:#8FA096; --line:#2A362F; --accent:#FF6A3D; --accent-dim:#8B3A20;}
   *{box-sizing:border-box; margin:0; padding:0;}
   html{scroll-behavior:smooth; scroll-padding-top:env(safe-area-inset-top,0px);}
-  body{
-    background:var(--bg); color:var(--text);
-    font-family:'Inter',system-ui,sans-serif;
-    font-size:16px; line-height:1.6;
-    -webkit-font-smoothing:antialiased;
-  }
-  h1,h2,h3,.wordmark{
-    font-family:'Big Shoulders Display',sans-serif;
-    font-weight:800;
-    letter-spacing:0.01em;
-    line-height:0.95;
-  }
+  body{background:var(--bg); color:var(--text); font-family:'Inter',system-ui,sans-serif; font-size:16px; line-height:1.6; -webkit-font-smoothing:antialiased;}
+  h1,h2,h3,.wordmark{font-family:'Big Shoulders Display',sans-serif; font-weight:800; letter-spacing:0.01em; line-height:0.95;}
   a{color:inherit; text-decoration:none;}
   img{max-width:100%; display:block;}
   .wrap{max-width:1100px; margin:0 auto; padding:0 24px;}
   .row-scroll{overflow-x:auto;}
 
   /* Header */
-  header{
-    position:sticky; top:0; top:env(safe-area-inset-top,0px);
-    z-index:20; background:color-mix(in srgb, var(--bg) 88%, transparent);
-    backdrop-filter:blur(8px);
-    border-bottom:1px solid var(--line);
-  }
+  header{position:sticky; top:0; top:env(safe-area-inset-top,0px); z-index:20; background:color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter:blur(8px); border-bottom:1px solid var(--line);}
   .nav{display:flex; align-items:center; justify-content:space-between; padding:18px 24px;}
   .wordmark{font-size:22px; font-weight:800;}
   .wordmark span{color:var(--accent);}
-  .navlinks{display:flex; gap:32px; font-size:14px; color:var(--muted);}
+  .navlinks{display:none; gap:32px; font-size:14px; color:var(--muted);}
   .navlinks a:hover{color:var(--text);}
-  .navlinks{display:none;}
   @media(min-width:760px){.navlinks{display:flex;}}
-  .btn{
-    display:inline-block; padding:11px 22px; border-radius:2px;
-    background:var(--accent); color:#100804; font-weight:600; font-size:14px;
-    font-family:'Inter'; border:1px solid var(--accent);
-  }
+  .btn{display:inline-block; padding:11px 22px; border-radius:2px; background:var(--accent); color:#100804; font-weight:600; font-size:14px; font-family:'Inter'; border:1px solid var(--accent);}
   .btn:focus-visible, a:focus-visible, button:focus-visible{outline:2px solid var(--accent); outline-offset:3px;}
-  .btn-outline{
-    background:transparent; color:var(--text); border:1px solid var(--line);
-  }
+  .btn-outline{background:transparent; color:var(--text); border:1px solid var(--line);}
 
   /* Hero */
   .hero{padding:88px 24px 64px; border-bottom:1px solid var(--line);}
@@ -123,11 +93,7 @@
   .hero h1 em{font-style:normal; color:var(--accent);}
   .hero-sub{color:var(--muted); font-size:18px; max-width:520px; margin:26px 0 34px;}
   .hero-cta{display:flex; gap:14px; flex-wrap:wrap;}
-
-  .hero-strip{
-    margin-top:64px; display:grid; grid-template-columns:repeat(2,1fr); gap:0;
-    border-top:1px solid var(--line);
-  }
+  .hero-strip{margin-top:64px; display:grid; grid-template-columns:repeat(2,1fr); gap:0; border-top:1px solid var(--line);}
   @media(min-width:700px){.hero-strip{grid-template-columns:repeat(4,1fr);}}
   .stat{padding:22px 20px; border-right:1px solid var(--line); border-bottom:1px solid var(--line);}
   .stat:last-child{border-right:none;}
@@ -142,11 +108,7 @@
 
   /* Services */
   .svc-list{border-top:1px solid var(--line);}
-  .svc-row{
-    display:grid; grid-template-columns:1fr; gap:6px;
-    padding:26px 0; border-bottom:1px solid var(--line);
-    align-items:baseline;
-  }
+  .svc-row{display:grid; grid-template-columns:1fr; gap:6px; padding:26px 0; border-bottom:1px solid var(--line); align-items:baseline;}
   @media(min-width:700px){.svc-row{grid-template-columns:260px 1fr 120px; gap:24px;}}
   .svc-row h3{font-size:24px; font-weight:700;}
   .svc-row p{color:var(--muted); font-size:15px; max-width:480px;}
@@ -172,11 +134,12 @@
   .approach-item p{color:var(--muted); font-size:14px;}
 
   /* CTA */
-  .cta{
-    background:var(--surface-2); text-align:left;
-  }
+  .cta{background:var(--surface-2); text-align:left;}
   .cta h2{font-size:clamp(30px,5vw,56px); max-width:700px;}
   .cta p{color:var(--muted); margin:18px 0 30px; max-width:460px;}
+  .cta .offices{display:flex; flex-wrap:wrap; gap:32px; margin-top:34px;}
+  .cta .offices p{margin:0; max-width:300px; font-size:14px;}
+  .offices strong{color:var(--text);}
 
   footer{padding:40px 24px calc(40px + env(safe-area-inset-bottom,0px));}
   .foot-row{display:flex; flex-wrap:wrap; gap:24px; justify-content:space-between; align-items:center; padding-bottom:24px; border-bottom:1px solid var(--line);}
@@ -229,36 +192,12 @@
         <p>Software that sits close to the equipment — and the platforms built on top of it.</p>
       </div>
       <div class="svc-list">
-        <div class="svc-row">
-          <h3>Industrial Monitoring & IoT</h3>
-          <p>Real-time dashboards and sensor pipelines for temperature, pressure, and load data across plants and sites.</p>
-          <div class="tag">Core</div>
-        </div>
-        <div class="svc-row">
-          <h3>Custom Software Development</h3>
-          <p>Line-of-business systems for maintenance, inventory, compliance, and field operations.</p>
-          <div class="tag">Core</div>
-        </div>
-        <div class="svc-row">
-          <h3>Predictive Maintenance & AI</h3>
-          <p>Models that flag equipment drift and failure risk before it becomes downtime.</p>
-          <div class="tag">AI/ML</div>
-        </div>
-        <div class="svc-row">
-          <h3>Cloud & Data Platforms</h3>
-          <p>Unified data infrastructure connecting SCADA, ERP, and site-level systems.</p>
-          <div class="tag">Platform</div>
-        </div>
-        <div class="svc-row">
-          <h3>Mobile Field Apps</h3>
-          <p>Offline-capable apps for technicians — inspections, work orders, and reporting from the field.</p>
-          <div class="tag">Mobile</div>
-        </div>
-        <div class="svc-row">
-          <h3>UI/UX for Technical Products</h3>
-          <p>Interfaces built for operators, not just admins — clear under alarm conditions, not just in demos.</p>
-          <div class="tag">Design</div>
-        </div>
+        <div class="svc-row"><h3>Industrial Monitoring & IoT</h3><p>Real-time dashboards and sensor pipelines for temperature, pressure, and load data across plants and sites.</p><div class="tag">Core</div></div>
+        <div class="svc-row"><h3>Custom Software Development</h3><p>Line-of-business systems for maintenance, inventory, compliance, and field operations.</p><div class="tag">Core</div></div>
+        <div class="svc-row"><h3>Predictive Maintenance & AI</h3><p>Models that flag equipment drift and failure risk before it becomes downtime.</p><div class="tag">AI/ML</div></div>
+        <div class="svc-row"><h3>Cloud & Data Platforms</h3><p>Unified data infrastructure connecting SCADA, ERP, and site-level systems.</p><div class="tag">Platform</div></div>
+        <div class="svc-row"><h3>Mobile Field Apps</h3><p>Offline-capable apps for technicians — inspections, work orders, and reporting from the field.</p><div class="tag">Mobile</div></div>
+        <div class="svc-row"><h3>UI/UX for Technical Products</h3><p>Interfaces built for operators, not just admins — clear under alarm conditions, not just in demos.</p><div class="tag">Design</div></div>
       </div>
     </div>
   </section>
@@ -302,9 +241,10 @@
       <div class="hero-cta">
         <a href="mailto:info@termotech.in" class="btn">info@termotech.in</a>
       </div>
-      <p style="margin-top:34px; color:var(--muted); font-size:14px; max-width:420px;">
-        Embassy Manyata Business Park, Hebbal Outer Ring Road, Nagavara, Bengaluru, Karnataka – 560045
-      </p>
+      <div class="offices">
+        <p><strong>Bengaluru (Head office)</strong><br>Embassy Manyata Business Park, Hebbal Outer Ring Road, Nagavara, Bengaluru, Karnataka – 560045</p>
+        <p><strong>Hyderabad (Branch)</strong><br>Uppal, Hyderabad, Telangana – 500039</p>
+      </div>
     </div>
   </section>
 </main>
@@ -325,7 +265,7 @@
     </div>
     <div class="wrap foot-bottom" style="padding:0;">
       <span>© 2026 Termotech. All rights reserved.</span>
-      <span>Embassy Manyata Business Park, Bengaluru</span>
+      <span>Bengaluru · Uppal, Hyderabad</span>
     </div>
   </div>
 </footer>
